@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{hero.name}} - {{hero.title}}</title>
+    <meta name="description" content="{{hero.tagline}}">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-headline">{{hero.headline}}</h1>
+            <h2 class="hero-name">{{hero.name}}</h2>
+            <p class="hero-title">{{hero.title}}</p>
+            <p class="hero-tagline">{{hero.tagline}}</p>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p class="about-summary">{{about.summary}}</p>
+                <div class="highlights">
+                    <h3>Key Highlights</h3>
+                    <ul>
+                        {{#each about.highlights}}
+                        <li>{{this}}</li>
+                        {{/each}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience">
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <div class="experience-list">
+                {{#each experience}}
+                <div class="experience-item">
+                    <h3>{{role}}</h3>
+                    <h4>{{company}}</h4>
+                    <p class="duration">{{duration}}</p>
+                    <p class="description">{{description}}</p>
+                </div>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <div class="container">
+            <h2>Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-tags">
+                        {{#each skills.technical}}
+                        <span class="skill-tag">{{this}}</span>
+                        {{/each}}
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Competencies</h3>
+                    <div class="skill-tags">
+                        {{#each skills.soft}}
+                        <span class="skill-tag">{{this}}</span>
+                        {{/each}}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="education-list">
+                {{#each education}}
+                <div class="education-item">
+                    <h3>{{degree}}</h3>
+                    <h4>{{school}}</h4>
+                    <p class="year">{{year}}</p>
+                    {{#if field}}<p class="field">{{field}}</p>{{/if}}
+                </div>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-info">
+                {{#if contact.email}}<p>Email: <a href="mailto:{{contact.email}}">{{contact.email}}</a></p>{{/if}}
+                {{#if contact.location}}<p>Location: {{contact.location}}</p>{{/if}}
+                {{#if contact.linkedin}}<p>LinkedIn: <a href="{{contact.linkedin}}" target="_blank">View Profile</a></p>{{/if}}
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 {{hero.name}}. Generated with LinkedIn to Website CLI.</p>
+        </div>
+    </footer>
+</body>
+</html>

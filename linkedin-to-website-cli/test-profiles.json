@@ -1,0 +1,64 @@
+{
+  "testProfiles": [
+    {
+      "name": "Software Developer",
+      "url": "https://linkedin.com/in/john-developer",
+      "description": "Full-stack developer with React and Node.js experience",
+      "expectedFeatures": ["technical skills", "GitHub projects", "coding experience"]
+    },
+    {
+      "name": "Marketing Manager", 
+      "url": "https://linkedin.com/in/sarah-marketing",
+      "description": "Digital marketing professional with campaign management experience",
+      "expectedFeatures": ["campaign results", "marketing skills", "business achievements"]
+    },
+    {
+      "name": "Recent Graduate",
+      "url": "https://linkedin.com/in/alex-graduate", 
+      "description": "Computer Science graduate seeking entry-level positions",
+      "expectedFeatures": ["education focus", "internships", "academic projects"]
+    },
+    {
+      "name": "Consultant",
+      "url": "https://linkedin.com/in/mike-consultant",
+      "description": "Business consultant with strategy and operations expertise", 
+      "expectedFeatures": ["client work", "consulting skills", "business impact"]
+    },
+    {
+      "name": "Executive",
+      "url": "https://linkedin.com/in/lisa-executive",
+      "description": "Senior executive with leadership and P&L responsibility",
+      "expectedFeatures": ["leadership experience", "business results", "team management"]
+    }
+  ],
+  "mockProfileData": {
+    "name": "John Developer",
+    "title": "Senior Full Stack Developer",
+    "summary": "Experienced software developer with 5+ years building scalable web applications using React, Node.js, and cloud technologies.",
+    "experience": [
+      {
+        "company": "Tech Corp",
+        "role": "Senior Full Stack Developer", 
+        "duration": "2022 - Present",
+        "description": "Lead development of customer-facing web applications serving 100K+ users. Built microservices architecture using Node.js and deployed on AWS."
+      },
+      {
+        "company": "StartupXYZ",
+        "role": "Software Developer",
+        "duration": "2020 - 2022", 
+        "description": "Developed React-based dashboard and REST APIs. Improved application performance by 40% through optimization."
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Technology",
+        "degree": "Bachelor of Computer Science",
+        "year": "2020",
+        "field": "Software Engineering"
+      }
+    ],
+    "skills": ["JavaScript", "React", "Node.js", "AWS", "Python", "Docker"],
+    "location": "San Francisco, CA",
+    "email": "john@example.com"
+  }
+}
